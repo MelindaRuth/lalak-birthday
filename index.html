@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f0e7">
+    <meta name="description" content="A little birthday surprise for Lalak, from Mell.">
+    <title>Happy 21st, Lalakkk! — from Mell</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header" aria-label="Birthday surprise">
+      <a class="wordmark" href="#home" aria-label="Kembali ke sampul">L<span>·</span>M</a>
+      <span class="header-note">a little birthday archive</span>
+      <a class="header-link" href="#letter">for you, always <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A VERY SPECIAL EDITION <span class="issue-number">No. 21</span></p>
+          <h1 id="hero-title">Happy 21st,<br><em data-config="heroName">Lalakkk</em><span class="title-exclamation">!</span></h1>
+          <p class="hero-subtitle">From kelas 1 SMA to semester 5.<br><em>Look at us now.</em></p>
+          <button class="button button-dark" id="open-surprise" type="button">Open your surprise <span aria-hidden="true">✦</span></button>
+          <p class="hero-signoff">with love, <span data-config="creatorName">Mell</span> <span aria-hidden="true">♡</span></p>
+        </div>
+        <div class="hero-art" aria-label="A little photo of us">
+          <div class="photo-frame hero-photo">
+            <img data-photo-index="3" alt="" hidden>
+            <span class="photo-placeholder" aria-hidden="true">our<br>little<br>archive</span>
+            <span class="photo-index">FIG. 01 — US, ALWAYS</span>
+          </div>
+          <span class="hero-sticker" aria-hidden="true">bestie<br>edition <b>♡</b></span>
+          <span class="hero-side-note" aria-hidden="true">the story<br>keeps going</span>
+          <div class="hero-scribble" aria-hidden="true">✳</div>
+        </div>
+        <a class="scroll-cue" href="#memories"><span></span> SCROLL TO OPEN</a>
+      </section>
+
+      <section class="memories section-shell" id="memories" aria-labelledby="memories-title">
+        <div class="section-heading">
+          <p class="eyebrow">CHAPTERS, LITTLE AND BIG <span class="issue-number">01 / 03</span></p>
+          <h2 id="memories-title" tabindex="-1">Look how far<br><em>we’ve come.</em></h2>
+        </div>
+        <div class="memories-layout">
+          <div class="memory-card">
+            <div class="tab-list" role="tablist" aria-label="Pilih bab kenangan">
+              <button class="memory-tab" id="tab-sma1" type="button" role="tab" aria-selected="true" aria-controls="memory-panel" tabindex="0" data-memory="sma1">Kelas 1 SMA</button>
+              <button class="memory-tab" id="tab-sma" type="button" role="tab" aria-selected="false" aria-controls="memory-panel" tabindex="-1" data-memory="sma">Masa SMA</button>
+              <button class="memory-tab" id="tab-college" type="button" role="tab" aria-selected="false" aria-controls="memory-panel" tabindex="-1" data-memory="college">Semester 5</button>
+            </div>
+            <div class="memory-panel" id="memory-panel" role="tabpanel" aria-labelledby="tab-sma1" tabindex="0" aria-live="polite">
+              <p class="memory-overline" id="memory-overline">CHAPTER ONE</p>
+              <p class="memory-copy" id="memory-copy"></p>
+              <span class="memory-doodle" aria-hidden="true">✳</span>
+            </div>
+            <p class="memory-footnote"><span aria-hidden="true">↳</span> no timeline, just us growing up together.</p>
+          </div>
+        </div>
+        <div class="photo-archive">
+          <div class="archive-heading">
+            <h3>The little photo archive</h3>
+            <p><span id="photo-count">17</span> photos, in no particular order. Just us. <span aria-hidden="true">♡</span></p>
+          </div>
+          <div class="photo-gallery" id="photo-gallery" aria-label="Semua foto Lalak dan Mell"></div>
+        </div>
+      </section>
+
+      <section class="wish-section section-shell" id="wish" aria-labelledby="wish-title">
+        <div class="wish-copy">
+          <p class="eyebrow">A SMALL PAUSE FOR A BIG WISH <span class="issue-number">02 / 03</span></p>
+          <h2 id="wish-title">Make a <em>wish.</em></h2>
+          <p class="wish-instruction">Take a tiny birthday moment, close your eyes if you want, and make it count.</p>
+        </div>
+        <div class="wish-stage">
+          <div class="candle-scene" id="candle-scene">
+            <span class="candle-sparkle sparkle-one" aria-hidden="true">✦</span>
+            <span class="candle-sparkle sparkle-two" aria-hidden="true">✳</span>
+            <div class="flame" id="flame" aria-hidden="true"></div>
+            <div class="candle" aria-label="Lilin ulang tahun">
+              <span class="candle-wick" aria-hidden="true"></span>
+              <span class="candle-stripe" aria-hidden="true"></span>
+            </div>
+            <div class="cake" aria-hidden="true"><span></span></div>
+          </div>
+          <button class="button button-blue" id="blow-button" type="button" aria-describedby="wish-message">Tiup lilinnya!</button>
+          <p class="wish-message" id="wish-message" role="status" aria-live="polite" hidden>Wish made. I hope the one you’re thinking of comes true. <span aria-hidden="true">♡</span></p>
+          <div class="confetti" id="confetti" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="letter-section section-shell" id="letter" aria-labelledby="letter-title">
+        <div class="letter-heading">
+          <p class="eyebrow">SOMETHING FROM MY HEART <span class="issue-number">03 / 03</span></p>
+          <h2 id="letter-title">A little letter<br><em>for you.</em></h2>
+        </div>
+        <div class="letter-wrap">
+          <div class="letter-decor" aria-hidden="true">for my favourite<br>person <span>♡</span></div>
+          <article class="letter-paper" id="letter-paper">
+            <div class="letter-topline"><span>DEAR <span data-config="friendName">Lalak</span></span><span>✳</span></div>
+            <div class="letter-content" id="letter-content" hidden>
+              <p>Happy 21st, <span data-config="friendName">Lalak</span>! Kadang aku masih suka mikir, kok kita udah semester 5 aja ya? Rasanya belum lama sejak kita kenal di kelas 1 SMA dan 17 Tahun yg memorable itu. Thank you for being someone I can tell the random stuff to, sama hal-hal yang kadang susah aku ceritain.</p>
+              <p>Di umur 21 ini, aku doain kamu sehat, ketemu banyak hal yang bikin kamu genuinely happy, dan punya keberanian buat ngejar yang kamu mau. I hope the things you’ve been working for start to fall into place, and that you give yourself time to rest along the way. Semoga ada banyak hari yang berakhir dengan kamu mikir, ‘Hari ini aku seneng banget.’</p>
+              <p>Wishing you the very best, always. Aku bangga sama kamu, and I’m rooting for you. Happy birthday, bestie. <span aria-hidden="true">♡</span></p>
+              <p class="letter-signature">with all my love,<br><em data-config="creatorName">Mell</em></p>
+            </div>
+            <div class="letter-seal" aria-hidden="true">♡</div>
+            <button class="button button-outline" id="letter-button" type="button" aria-expanded="false" aria-controls="letter-content">Buka suratnya <span aria-hidden="true">↗</span></button>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="surprise-dialog" id="surprise-dialog" aria-labelledby="surprise-title">
+      <div class="surprise-card">
+        <form method="dialog" class="surprise-close-form">
+          <button class="surprise-close" type="submit" aria-label="Tutup kejutan">×</button>
+        </form>
+        <p class="eyebrow">JUST A LITTLE SOMETHING FOR YOU</p>
+        <div class="surprise-photo">
+          <img data-surprise-photo-index="0" alt="" hidden>
+          <span class="photo-placeholder" aria-hidden="true">our<br>little<br>archive</span>
+          <span class="surprise-photo-caption">a favourite kind of company</span>
+        </div>
+        <h2 id="surprise-title">Surprise,<br><em>Lalakkk!</em></h2>
+        <p class="surprise-message">Aku simpen 17 foto kecil kita di sini. Dari kelas 1 SMA sampai semester 5—look at us now. ♡</p>
+        <button class="button button-dark surprise-continue" id="continue-surprise" type="button">More of us <span aria-hidden="true">↓</span></button>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <span class="footer-flourish" aria-hidden="true">✳</span>
+      <p class="footer-message">to more stories, <em>whenever they happen.</em></p>
+      <p class="watermark">Made with love by <span data-config="watermarkName">Mel</span> <span aria-hidden="true">♡</span> <span data-config="year">2026</span></p>
+    </footer>
+  </body>
+</html>
